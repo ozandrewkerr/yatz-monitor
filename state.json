@@ -21,8 +21,7 @@
     4371,
     4372,
     4373,
-    4374,
-    4387
+    4374
   ],
   "detail": [
     {
@@ -200,14 +199,6 @@
       "volsNeeded": 1,
       "place": "Taronga Zoo Sydney",
       "note": "Dinosaur Encounters: Meet GEO in The Hive"
-    },
-    {
-      "slotNum": 4387,
-      "title": "YATZeD",
-      "start": "2027-01-15T12:00:00.000-05:00",
-      "volsNeeded": 1,
-      "place": "Taronga Zoo Sydney",
-      "note": "Animal vs Human Brains: Seminar Room 3"
     }
   ],
   "lastDigest": "2026-12-04"
