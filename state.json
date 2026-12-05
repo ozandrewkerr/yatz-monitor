@@ -6,7 +6,6 @@
     4300,
     4301,
     4309,
-    4310,
     4315,
     4316,
     4317,
@@ -52,7 +51,7 @@
       "slotNum": 4300,
       "title": "YATZeD",
       "start": "2027-01-15T10:00:00.000-05:00",
-      "volsNeeded": 13,
+      "volsNeeded": 12,
       "place": "Taronga Zoo Sydney",
       "note": "Disney Animals Part 2 (The Movie): Seminar Room 3"
     },
@@ -73,18 +72,10 @@
       "note": "Prehistoric Animals: Seminar Room 3"
     },
     {
-      "slotNum": 4310,
-      "title": "YATZeD",
-      "start": "2027-01-19T10:00:00.000-05:00",
-      "volsNeeded": 2,
-      "place": "Taronga Zoo Sydney",
-      "note": "Australian Birds: Seminar Room 3"
-    },
-    {
       "slotNum": 4315,
       "title": "YATZeD",
       "start": "2027-01-20T10:00:00.000-05:00",
-      "volsNeeded": 15,
+      "volsNeeded": 14,
       "place": "Taronga Zoo Sydney",
       "note": "ID Badge Craft - Session 1, choose only one session"
     },
@@ -100,7 +91,7 @@
       "slotNum": 4317,
       "title": "YATZeD",
       "start": "2027-01-20T12:00:00.000-05:00",
-      "volsNeeded": 16,
+      "volsNeeded": 15,
       "place": "Taronga Zoo Sydney",
       "note": "ID Badge Craft - Session 3, choose only one session"
     },
@@ -108,7 +99,7 @@
       "slotNum": 4326,
       "title": "YATZeD",
       "start": "2027-01-06T13:00:00.000-05:00",
-      "volsNeeded": 4,
+      "volsNeeded": 2,
       "place": "Taronga Zoo Sydney",
       "note": "Johnny Cakes #1 with Bill: Seminar Room 3"
     },
@@ -140,7 +131,7 @@
       "slotNum": 4332,
       "title": "YATZeD",
       "start": "2027-01-12T13:30:00.000-05:00",
-      "volsNeeded": 19,
+      "volsNeeded": 18,
       "place": "Taronga Zoo Sydney",
       "note": "Message Sticks #1 with Bill: Seminar Room 3"
     },
@@ -164,7 +155,7 @@
       "slotNum": 4368,
       "title": "Special Events",
       "start": "2027-01-28T13:00:00.000-05:00",
-      "volsNeeded": 78,
+      "volsNeeded": 77,
       "place": "Taronga Zoo Sydney",
       "note": "Inverts Australia Movie Fundraiser: $15 tickets, more details to come"
     },
@@ -201,5 +192,5 @@
       "note": "Dinosaur Encounters: Meet GEO in The Hive"
     }
   ],
-  "lastDigest": "2026-12-04"
+  "lastDigest": "2026-12-05"
 }
