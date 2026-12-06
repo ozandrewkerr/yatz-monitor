@@ -32,7 +32,7 @@
       "slotNum": 4296,
       "title": "YATZeD",
       "start": "2027-01-11T13:00:00.000-05:00",
-      "volsNeeded": 10,
+      "volsNeeded": 7,
       "place": "Taronga Zoo Sydney",
       "note": "Dinosaurs : Seminar Room 3"
     },
@@ -40,7 +40,7 @@
       "slotNum": 4298,
       "title": "YATZeD",
       "start": "2027-01-13T09:00:00.000-05:00",
-      "volsNeeded": 14,
+      "volsNeeded": 13,
       "place": "Taronga Zoo Sydney",
       "note": "Alumni Career Day: Seminar Room 3"
     },
@@ -48,7 +48,7 @@
       "slotNum": 4300,
       "title": "YATZeD",
       "start": "2027-01-15T10:00:00.000-05:00",
-      "volsNeeded": 12,
+      "volsNeeded": 11,
       "place": "Taronga Zoo Sydney",
       "note": "Disney Animals Part 2 (The Movie): Seminar Room 3"
     },
@@ -64,7 +64,7 @@
       "slotNum": 4309,
       "title": "YATZeD",
       "start": "2027-01-22T13:00:00.000-05:00",
-      "volsNeeded": 9,
+      "volsNeeded": 8,
       "place": "Taronga Zoo Sydney",
       "note": "Prehistoric Animals: Seminar Room 3"
     },
@@ -72,7 +72,7 @@
       "slotNum": 4315,
       "title": "YATZeD",
       "start": "2027-01-20T10:00:00.000-05:00",
-      "volsNeeded": 14,
+      "volsNeeded": 13,
       "place": "Taronga Zoo Sydney",
       "note": "ID Badge Craft - Session 1, choose only one session"
     },
@@ -88,7 +88,7 @@
       "slotNum": 4317,
       "title": "YATZeD",
       "start": "2027-01-20T12:00:00.000-05:00",
-      "volsNeeded": 15,
+      "volsNeeded": 14,
       "place": "Taronga Zoo Sydney",
       "note": "ID Badge Craft - Session 3, choose only one session"
     },
@@ -144,15 +144,15 @@
       "slotNum": 4368,
       "title": "Special Events",
       "start": "2027-01-28T13:00:00.000-05:00",
-      "volsNeeded": 76,
+      "volsNeeded": 75,
       "place": "Taronga Zoo Sydney",
       "note": "Inverts Australia Movie Fundraiser: $15 tickets, more details to come"
     },
     {
       "slotNum": 4371,
       "title": "Campaigns & Activations",
-      "start": "2026-12-10T10:00:00.000-05:00",
-      "volsNeeded": 1,
+      "start": "2026-12-12T10:00:00.000-05:00",
+      "volsNeeded": 9,
       "place": "Taronga Zoo Sydney",
       "note": "Dinosaur Spot Guide - Morning Shift: meet GEO at Dino Hub"
     },
@@ -165,5 +165,5 @@
       "note": "Zoo Friends Dinosaurs Early Morning Walk : Dino Encounters: Meet in The Hive"
     }
   ],
-  "lastDigest": "2026-12-05"
+  "lastDigest": "2026-12-06"
 }
