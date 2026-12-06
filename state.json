@@ -17,7 +17,8 @@
     4334,
     4368,
     4371,
-    4378
+    4378,
+    4380
   ],
   "detail": [
     {
@@ -163,6 +164,14 @@
       "volsNeeded": 1,
       "place": "Taronga Zoo Sydney",
       "note": "Zoo Friends Dinosaurs Early Morning Walk : Dino Encounters: Meet in The Hive"
+    },
+    {
+      "slotNum": 4380,
+      "title": "Lunch & Learns",
+      "start": "2026-12-09T12:00:00.000-05:00",
+      "volsNeeded": 1,
+      "place": "Taronga Zoo Sydney",
+      "note": "Lucy Ockert on Little Penguins Genomics; TISL Lecture Theatre"
     }
   ],
   "lastDigest": "2026-12-06"
