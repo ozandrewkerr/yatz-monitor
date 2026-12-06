@@ -16,7 +16,8 @@
     4332,
     4334,
     4368,
-    4371
+    4371,
+    4378
   ],
   "detail": [
     {
@@ -95,7 +96,7 @@
       "slotNum": 4326,
       "title": "YATZeD",
       "start": "2027-01-06T13:00:00.000-05:00",
-      "volsNeeded": 2,
+      "volsNeeded": 1,
       "place": "Taronga Zoo Sydney",
       "note": "Johnny Cakes #1 with Bill: Seminar Room 3"
     },
@@ -154,6 +155,14 @@
       "volsNeeded": 1,
       "place": "Taronga Zoo Sydney",
       "note": "Dinosaur Spot Guide - Morning Shift: meet GEO at Dino Hub"
+    },
+    {
+      "slotNum": 4378,
+      "title": "Special Events",
+      "start": "2026-12-12T08:15:00.000-05:00",
+      "volsNeeded": 1,
+      "place": "Taronga Zoo Sydney",
+      "note": "Zoo Friends Dinosaurs Early Morning Walk : Dino Encounters: Meet in The Hive"
     }
   ],
   "lastDigest": "2026-12-05"
