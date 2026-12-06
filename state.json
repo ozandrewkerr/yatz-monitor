@@ -15,9 +15,7 @@
     4332,
     4334,
     4368,
-    4371,
-    4378,
-    4380
+    4378
   ],
   "detail": [
     {
@@ -56,7 +54,7 @@
       "slotNum": 4301,
       "title": "YATZeD",
       "start": "2027-01-18T09:00:00.000-05:00",
-      "volsNeeded": 14,
+      "volsNeeded": 13,
       "place": "Taronga Zoo Sydney",
       "note": "Leadership Bites: Seminar Room 3"
     },
@@ -141,28 +139,12 @@
       "note": "Inverts Australia Movie Fundraiser: $15 tickets, more details to come"
     },
     {
-      "slotNum": 4371,
-      "title": "Campaigns & Activations",
-      "start": "2026-12-12T10:00:00.000-05:00",
-      "volsNeeded": 9,
-      "place": "Taronga Zoo Sydney",
-      "note": "Dinosaur Spot Guide - Morning Shift: meet GEO at Dino Hub"
-    },
-    {
       "slotNum": 4378,
       "title": "Special Events",
       "start": "2026-12-12T08:15:00.000-05:00",
       "volsNeeded": 1,
       "place": "Taronga Zoo Sydney",
       "note": "Zoo Friends Dinosaurs Early Morning Walk : Dino Encounters: Meet in The Hive"
-    },
-    {
-      "slotNum": 4380,
-      "title": "Lunch & Learns",
-      "start": "2026-12-09T12:00:00.000-05:00",
-      "volsNeeded": 1,
-      "place": "Taronga Zoo Sydney",
-      "note": "Lucy Ockert on Little Penguins Genomics; TISL Lecture Theatre"
     }
   ],
   "lastDigest": "2026-12-06"
