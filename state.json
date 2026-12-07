@@ -1,5 +1,178 @@
 {
-  "openSlots": [],
-  "detail": [],
+  "openSlots": [
+    4294,
+    4296,
+    4298,
+    4300,
+    4301,
+    4309,
+    4315,
+    4316,
+    4317,
+    4328,
+    4329,
+    4331,
+    4332,
+    4334,
+    4366,
+    4368,
+    4371,
+    4375,
+    4396
+  ],
+  "detail": [
+    {
+      "slotNum": 4294,
+      "title": "YATZeD",
+      "start": "2027-01-06T10:00:00.000-05:00",
+      "volsNeeded": 2,
+      "place": "Taronga Zoo Sydney",
+      "note": "Community In and Around The Zoo: Seminar Room 3"
+    },
+    {
+      "slotNum": 4296,
+      "title": "YATZeD",
+      "start": "2027-01-11T13:00:00.000-05:00",
+      "volsNeeded": 2,
+      "place": "Taronga Zoo Sydney",
+      "note": "Dinosaurs : Seminar Room 3"
+    },
+    {
+      "slotNum": 4298,
+      "title": "YATZeD",
+      "start": "2027-01-13T09:00:00.000-05:00",
+      "volsNeeded": 14,
+      "place": "Taronga Zoo Sydney",
+      "note": "Alumni Career Day: Seminar Room 3"
+    },
+    {
+      "slotNum": 4300,
+      "title": "YATZeD",
+      "start": "2027-01-15T10:00:00.000-05:00",
+      "volsNeeded": 10,
+      "place": "Taronga Zoo Sydney",
+      "note": "Disney Animals Part 2 (The Movie): Seminar Room 3"
+    },
+    {
+      "slotNum": 4301,
+      "title": "YATZeD",
+      "start": "2027-01-18T09:00:00.000-05:00",
+      "volsNeeded": 12,
+      "place": "Taronga Zoo Sydney",
+      "note": "Leadership Bites: Seminar Room 3"
+    },
+    {
+      "slotNum": 4309,
+      "title": "YATZeD",
+      "start": "2027-01-22T13:00:00.000-05:00",
+      "volsNeeded": 7,
+      "place": "Taronga Zoo Sydney",
+      "note": "Prehistoric Animals: Seminar Room 3"
+    },
+    {
+      "slotNum": 4315,
+      "title": "YATZeD",
+      "start": "2027-01-20T10:00:00.000-05:00",
+      "volsNeeded": 11,
+      "place": "Taronga Zoo Sydney",
+      "note": "ID Badge Craft - Session 1, choose only one session"
+    },
+    {
+      "slotNum": 4316,
+      "title": "YATZeD",
+      "start": "2027-01-20T11:00:00.000-05:00",
+      "volsNeeded": 7,
+      "place": "Taronga Zoo Sydney",
+      "note": "ID Badge Craft - Session 2, choose only one session"
+    },
+    {
+      "slotNum": 4317,
+      "title": "YATZeD",
+      "start": "2027-01-20T12:00:00.000-05:00",
+      "volsNeeded": 14,
+      "place": "Taronga Zoo Sydney",
+      "note": "ID Badge Craft - Session 3, choose only one session"
+    },
+    {
+      "slotNum": 4328,
+      "title": "YATZeD",
+      "start": "2027-01-27T10:00:00.000-05:00",
+      "volsNeeded": 9,
+      "place": "Taronga Zoo Sydney",
+      "note": "Johnny Cakes #3 with Bill: Seminar Room 3"
+    },
+    {
+      "slotNum": 4329,
+      "title": "YATZeD",
+      "start": "2027-01-07T14:00:00.000-05:00",
+      "volsNeeded": 12,
+      "place": "Taronga Zoo Sydney",
+      "note": "Cultural Walk #1 with Bill: Seminar Room 3"
+    },
+    {
+      "slotNum": 4331,
+      "title": "YATZeD",
+      "start": "2027-01-28T11:00:00.000-05:00",
+      "volsNeeded": 12,
+      "place": "Taronga Zoo Sydney",
+      "note": "Cultural Walk #3 with Bill: Seminar Room 3"
+    },
+    {
+      "slotNum": 4332,
+      "title": "YATZeD",
+      "start": "2027-01-12T13:30:00.000-05:00",
+      "volsNeeded": 17,
+      "place": "Taronga Zoo Sydney",
+      "note": "Message Sticks #1 with Bill: Seminar Room 3"
+    },
+    {
+      "slotNum": 4334,
+      "title": "YATZeD",
+      "start": "2027-01-29T10:00:00.000-05:00",
+      "volsNeeded": 19,
+      "place": "Taronga Zoo Sydney",
+      "note": "Message Sticks #3 with Bill: Seminar Room 3"
+    },
+    {
+      "slotNum": 4366,
+      "title": "YATZeD",
+      "start": "2027-01-22T09:00:00.000-05:00",
+      "volsNeeded": 2,
+      "place": "Taronga Zoo Sydney",
+      "note": "Craft Workshop: Seminar Room 3"
+    },
+    {
+      "slotNum": 4368,
+      "title": "Special Events",
+      "start": "2027-01-28T13:00:00.000-05:00",
+      "volsNeeded": 67,
+      "place": "Taronga Zoo Sydney",
+      "note": "Inverts Australia Movie Fundraiser: $15 tickets, more details to come"
+    },
+    {
+      "slotNum": 4371,
+      "title": "Campaigns & Activations",
+      "start": "2026-12-12T10:00:00.000-05:00",
+      "volsNeeded": 9,
+      "place": "Taronga Zoo Sydney",
+      "note": "Dinosaur Spot Guide - Morning Shift: meet GEO at Dino Hub"
+    },
+    {
+      "slotNum": 4375,
+      "title": "Campaigns & Activations",
+      "start": "2027-01-14T10:00:00.000-05:00",
+      "volsNeeded": 1,
+      "place": "Taronga Zoo Sydney",
+      "note": "Litter Free Oceans Pop Up: Meet GEO in The Hive"
+    },
+    {
+      "slotNum": 4396,
+      "title": "Lunch & Learns",
+      "start": "2026-12-15T12:00:00.000-05:00",
+      "volsNeeded": 40,
+      "place": "Taronga Zoo Sydney",
+      "note": "Koala Sentinel Program: Health & Disease across NSW; TISL Lecture Theatre"
+    }
+  ],
   "lastDigest": "2026-12-07"
 }
