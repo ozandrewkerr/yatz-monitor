@@ -1,6 +1,5 @@
 {
   "openSlots": [
-    4294,
     4298,
     4300,
     4301,
@@ -21,18 +20,10 @@
   ],
   "detail": [
     {
-      "slotNum": 4294,
-      "title": "YATZeD",
-      "start": "2027-01-06T10:00:00.000-05:00",
-      "volsNeeded": 2,
-      "place": "Taronga Zoo Sydney",
-      "note": "Community In and Around The Zoo: Seminar Room 3"
-    },
-    {
       "slotNum": 4298,
       "title": "YATZeD",
       "start": "2027-01-13T09:00:00.000-05:00",
-      "volsNeeded": 13,
+      "volsNeeded": 11,
       "place": "Taronga Zoo Sydney",
       "note": "Alumni Career Day: Seminar Room 3"
     },
@@ -56,7 +47,7 @@
       "slotNum": 4309,
       "title": "YATZeD",
       "start": "2027-01-22T13:00:00.000-05:00",
-      "volsNeeded": 5,
+      "volsNeeded": 4,
       "place": "Taronga Zoo Sydney",
       "note": "Prehistoric Animals: Seminar Room 3"
     },
@@ -88,7 +79,7 @@
       "slotNum": 4328,
       "title": "YATZeD",
       "start": "2027-01-27T10:00:00.000-05:00",
-      "volsNeeded": 8,
+      "volsNeeded": 9,
       "place": "Taronga Zoo Sydney",
       "note": "Johnny Cakes #3 with Bill: Seminar Room 3"
     },
@@ -96,7 +87,7 @@
       "slotNum": 4329,
       "title": "YATZeD",
       "start": "2027-01-07T14:00:00.000-05:00",
-      "volsNeeded": 9,
+      "volsNeeded": 8,
       "place": "Taronga Zoo Sydney",
       "note": "Cultural Walk #1 with Bill: Seminar Room 3"
     },
@@ -152,7 +143,7 @@
       "slotNum": 4396,
       "title": "Lunch & Learns",
       "start": "2026-12-15T12:00:00.000-05:00",
-      "volsNeeded": 36,
+      "volsNeeded": 34,
       "place": "Taronga Zoo Sydney",
       "note": "Koala Sentinel Program: Health & Disease across NSW; TISL Lecture Theatre"
     },
