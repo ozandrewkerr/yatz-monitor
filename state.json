@@ -4,7 +4,6 @@
     4298,
     4300,
     4301,
-    4308,
     4309,
     4315,
     4316,
@@ -54,18 +53,10 @@
       "note": "Leadership Bites: Seminar Room 3"
     },
     {
-      "slotNum": 4308,
-      "title": "YATZeD",
-      "start": "2027-01-21T12:00:00.000-05:00",
-      "volsNeeded": 1,
-      "place": "Taronga Zoo Sydney",
-      "note": "Conservation and Genetics: Seminar Room 3"
-    },
-    {
       "slotNum": 4309,
       "title": "YATZeD",
       "start": "2027-01-22T13:00:00.000-05:00",
-      "volsNeeded": 6,
+      "volsNeeded": 5,
       "place": "Taronga Zoo Sydney",
       "note": "Prehistoric Animals: Seminar Room 3"
     },
@@ -105,7 +96,7 @@
       "slotNum": 4329,
       "title": "YATZeD",
       "start": "2027-01-07T14:00:00.000-05:00",
-      "volsNeeded": 11,
+      "volsNeeded": 9,
       "place": "Taronga Zoo Sydney",
       "note": "Cultural Walk #1 with Bill: Seminar Room 3"
     },
@@ -121,7 +112,7 @@
       "slotNum": 4332,
       "title": "YATZeD",
       "start": "2027-01-12T13:30:00.000-05:00",
-      "volsNeeded": 17,
+      "volsNeeded": 16,
       "place": "Taronga Zoo Sydney",
       "note": "Message Sticks #1 with Bill: Seminar Room 3"
     },
@@ -137,15 +128,15 @@
       "slotNum": 4368,
       "title": "Special Events",
       "start": "2027-01-28T13:00:00.000-05:00",
-      "volsNeeded": 65,
+      "volsNeeded": 64,
       "place": "Taronga Zoo Sydney",
       "note": "Inverts Australia Movie Fundraiser: $15 tickets, more details to come"
     },
     {
       "slotNum": 4371,
       "title": "Campaigns & Activations",
-      "start": "2026-12-12T10:00:00.000-05:00",
-      "volsNeeded": 9,
+      "start": "2026-12-10T10:00:00.000-05:00",
+      "volsNeeded": 1,
       "place": "Taronga Zoo Sydney",
       "note": "Dinosaur Spot Guide - Morning Shift: meet GEO at Dino Hub"
     },
@@ -161,7 +152,7 @@
       "slotNum": 4396,
       "title": "Lunch & Learns",
       "start": "2026-12-15T12:00:00.000-05:00",
-      "volsNeeded": 38,
+      "volsNeeded": 36,
       "place": "Taronga Zoo Sydney",
       "note": "Koala Sentinel Program: Health & Disease across NSW; TISL Lecture Theatre"
     },
@@ -169,10 +160,10 @@
       "slotNum": 4406,
       "title": "Campaigns & Activations",
       "start": "2026-12-14T10:00:00.000-05:00",
-      "volsNeeded": 4,
+      "volsNeeded": 3,
       "place": "Taronga Zoo Sydney",
       "note": "Litter Free Oceans Pop - Up; Meet at front of TISL ingrounds"
     }
   ],
-  "lastDigest": "2026-12-08"
+  "lastDigest": "2026-12-09"
 }
