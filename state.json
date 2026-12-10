@@ -79,7 +79,7 @@
       "slotNum": 4328,
       "title": "YATZeD",
       "start": "2027-01-27T10:00:00.000-05:00",
-      "volsNeeded": 9,
+      "volsNeeded": 8,
       "place": "Taronga Zoo Sydney",
       "note": "Johnny Cakes #3 with Bill: Seminar Room 3"
     },
@@ -143,7 +143,7 @@
       "slotNum": 4396,
       "title": "Lunch & Learns",
       "start": "2026-12-15T12:00:00.000-05:00",
-      "volsNeeded": 34,
+      "volsNeeded": 33,
       "place": "Taronga Zoo Sydney",
       "note": "Koala Sentinel Program: Health & Disease across NSW; TISL Lecture Theatre"
     },
@@ -156,5 +156,5 @@
       "note": "Litter Free Oceans Pop - Up; Meet at front of TISL ingrounds"
     }
   ],
-  "lastDigest": "2026-12-09"
+  "lastDigest": "2026-12-10"
 }
