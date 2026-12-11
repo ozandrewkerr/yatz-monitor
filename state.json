@@ -14,7 +14,7 @@
     4334,
     4368,
     4371,
-    4380,
+    4374,
     4396,
     4406
   ],
@@ -31,7 +31,7 @@
       "slotNum": 4300,
       "title": "YATZeD",
       "start": "2027-01-15T10:00:00.000-05:00",
-      "volsNeeded": 9,
+      "volsNeeded": 7,
       "place": "Taronga Zoo Sydney",
       "note": "Disney Animals Part 2 (The Movie): Seminar Room 3"
     },
@@ -47,7 +47,7 @@
       "slotNum": 4309,
       "title": "YATZeD",
       "start": "2027-01-22T13:00:00.000-05:00",
-      "volsNeeded": 4,
+      "volsNeeded": 3,
       "place": "Taronga Zoo Sydney",
       "note": "Prehistoric Animals: Seminar Room 3"
     },
@@ -111,7 +111,7 @@
       "slotNum": 4334,
       "title": "YATZeD",
       "start": "2027-01-29T10:00:00.000-05:00",
-      "volsNeeded": 19,
+      "volsNeeded": 18,
       "place": "Taronga Zoo Sydney",
       "note": "Message Sticks #3 with Bill: Seminar Room 3"
     },
@@ -132,18 +132,18 @@
       "note": "Dinosaur Spot Guide - Morning Shift: meet GEO at Dino Hub"
     },
     {
-      "slotNum": 4380,
-      "title": "Lunch & Learns",
-      "start": "2026-12-09T12:00:00.000-05:00",
-      "volsNeeded": 2,
+      "slotNum": 4374,
+      "title": "Campaigns & Activations",
+      "start": "2026-12-11T11:00:00.000-05:00",
+      "volsNeeded": 1,
       "place": "Taronga Zoo Sydney",
-      "note": "Lucy Ockert on Little Penguins Genomics; TISL Lecture Theatre"
+      "note": "Dinosaur Encounters: Meet GEO in The Hive"
     },
     {
       "slotNum": 4396,
       "title": "Lunch & Learns",
       "start": "2026-12-15T12:00:00.000-05:00",
-      "volsNeeded": 33,
+      "volsNeeded": 31,
       "place": "Taronga Zoo Sydney",
       "note": "Koala Sentinel Program: Health & Disease across NSW; TISL Lecture Theatre"
     },
@@ -156,5 +156,5 @@
       "note": "Litter Free Oceans Pop - Up; Meet at front of TISL ingrounds"
     }
   ],
-  "lastDigest": "2026-12-10"
+  "lastDigest": "2026-12-11"
 }
