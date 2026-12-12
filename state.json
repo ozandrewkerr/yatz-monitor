@@ -47,7 +47,7 @@
       "slotNum": 4309,
       "title": "YATZeD",
       "start": "2027-01-22T13:00:00.000-05:00",
-      "volsNeeded": 3,
+      "volsNeeded": 4,
       "place": "Taronga Zoo Sydney",
       "note": "Prehistoric Animals: Seminar Room 3"
     },
@@ -79,7 +79,7 @@
       "slotNum": 4328,
       "title": "YATZeD",
       "start": "2027-01-27T10:00:00.000-05:00",
-      "volsNeeded": 8,
+      "volsNeeded": 7,
       "place": "Taronga Zoo Sydney",
       "note": "Johnny Cakes #3 with Bill: Seminar Room 3"
     },
@@ -87,7 +87,7 @@
       "slotNum": 4329,
       "title": "YATZeD",
       "start": "2027-01-07T14:00:00.000-05:00",
-      "volsNeeded": 8,
+      "volsNeeded": 7,
       "place": "Taronga Zoo Sydney",
       "note": "Cultural Walk #1 with Bill: Seminar Room 3"
     },
@@ -150,11 +150,11 @@
     {
       "slotNum": 4406,
       "title": "Campaigns & Activations",
-      "start": "2026-12-14T10:00:00.000-05:00",
-      "volsNeeded": 2,
+      "start": "2026-12-16T10:00:00.000-05:00",
+      "volsNeeded": 1,
       "place": "Taronga Zoo Sydney",
       "note": "Litter Free Oceans Pop - Up; Meet at front of TISL ingrounds"
     }
   ],
-  "lastDigest": "2026-12-11"
+  "lastDigest": "2026-12-12"
 }
