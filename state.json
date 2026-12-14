@@ -5,6 +5,7 @@
     4300,
     4301,
     4309,
+    4312,
     4315,
     4316,
     4317,
@@ -59,6 +60,14 @@
       "volsNeeded": 4,
       "place": "Taronga Zoo Sydney",
       "note": "Prehistoric Animals: Seminar Room 3"
+    },
+    {
+      "slotNum": 4312,
+      "title": "Zoo Adventures",
+      "start": "2026-12-21T12:00:00.000-05:00",
+      "volsNeeded": 1,
+      "place": "Taronga Zoo Sydney",
+      "note": "Afternoon Shift"
     },
     {
       "slotNum": 4315,
