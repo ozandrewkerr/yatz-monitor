@@ -16,7 +16,6 @@
     4368,
     4371,
     4374,
-    4396,
     4406
   ],
   "detail": [
@@ -147,14 +146,6 @@
       "volsNeeded": 1,
       "place": "Taronga Zoo Sydney",
       "note": "Dinosaur Encounters: Meet GEO in The Concert Lawns near Backyard to Bush"
-    },
-    {
-      "slotNum": 4396,
-      "title": "Lunch & Learns",
-      "start": "2026-12-15T12:00:00.000-05:00",
-      "volsNeeded": 31,
-      "place": "Taronga Zoo Sydney",
-      "note": "Koala Sentinel Program: Health & Disease across NSW; TISL Lecture Theatre"
     },
     {
       "slotNum": 4406,
