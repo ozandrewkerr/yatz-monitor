@@ -17,8 +17,7 @@
     4334,
     4368,
     4371,
-    4374,
-    4406
+    4374
   ],
   "detail": [
     {
@@ -164,14 +163,6 @@
       "volsNeeded": 4,
       "place": "Taronga Zoo Sydney",
       "note": "Dinosaur Encounters: Meet GEO in The Concert Lawns near Backyard to Bush"
-    },
-    {
-      "slotNum": 4406,
-      "title": "Campaigns & Activations",
-      "start": "2027-01-15T10:00:00.000-05:00",
-      "volsNeeded": 1,
-      "place": "Taronga Zoo Sydney",
-      "note": "Litter Free Oceans Pop - Up; Meet at front of TISL ingrounds"
     }
   ],
   "lastDigest": "2026-12-18"
