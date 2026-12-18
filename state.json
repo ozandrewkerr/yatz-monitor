@@ -19,7 +19,8 @@
     4368,
     4371,
     4374,
-    4375
+    4375,
+    4386
   ],
   "detail": [
     {
@@ -146,7 +147,7 @@
       "slotNum": 4366,
       "title": "YATZeD",
       "start": "2027-01-22T09:00:00.000-05:00",
-      "volsNeeded": 1,
+      "volsNeeded": 2,
       "place": "Taronga Zoo Sydney",
       "note": "Craft Workshop: Seminar Room 3"
     },
@@ -181,6 +182,14 @@
       "volsNeeded": 1,
       "place": "Taronga Zoo Sydney",
       "note": "Litter Free Oceans Pop Up: Meet GEO in The Hive"
+    },
+    {
+      "slotNum": 4386,
+      "title": "Special Events",
+      "start": "2027-01-22T14:00:00.000-05:00",
+      "volsNeeded": 1,
+      "place": "Taronga Zoo Sydney",
+      "note": "Social Movie Night : Movie TBC led by Leader Harrison TISL Lecture Theatre"
     }
   ],
   "lastDigest": "2026-12-18"
