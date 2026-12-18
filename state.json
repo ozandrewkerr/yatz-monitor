@@ -17,6 +17,7 @@
     4332,
     4334,
     4362,
+    4363,
     4366,
     4368,
     4371,
@@ -159,6 +160,14 @@
       "volsNeeded": 1,
       "place": "Taronga Zoo Sydney",
       "note": "Morning Shift"
+    },
+    {
+      "slotNum": 4363,
+      "title": "Zoo Adventures",
+      "start": "2027-01-19T12:00:00.000-05:00",
+      "volsNeeded": 1,
+      "place": "Taronga Zoo Sydney",
+      "note": "Afternoon Shift"
     },
     {
       "slotNum": 4366,
