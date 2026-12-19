@@ -5,7 +5,6 @@
     4298,
     4300,
     4301,
-    4308,
     4315,
     4316,
     4317,
@@ -58,17 +57,9 @@
       "slotNum": 4301,
       "title": "YATZeD",
       "start": "2027-01-18T09:00:00.000-05:00",
-      "volsNeeded": 10,
+      "volsNeeded": 9,
       "place": "Taronga Zoo Sydney",
       "note": "Leadership Bites: Seminar Room 3"
-    },
-    {
-      "slotNum": 4308,
-      "title": "YATZeD",
-      "start": "2027-01-21T12:00:00.000-05:00",
-      "volsNeeded": 1,
-      "place": "Taronga Zoo Sydney",
-      "note": "Conservation and Genetics: Seminar Room 3"
     },
     {
       "slotNum": 4315,
