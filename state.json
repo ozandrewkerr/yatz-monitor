@@ -1,6 +1,5 @@
 {
   "openSlots": [
-    4294,
     4296,
     4298,
     4300,
@@ -21,14 +20,6 @@
     4386
   ],
   "detail": [
-    {
-      "slotNum": 4294,
-      "title": "YATZeD",
-      "start": "2027-01-06T10:00:00.000-05:00",
-      "volsNeeded": 1,
-      "place": "Taronga Zoo Sydney",
-      "note": "Community In and Around The Zoo: Seminar Room 3"
-    },
     {
       "slotNum": 4296,
       "title": "YATZeD",
