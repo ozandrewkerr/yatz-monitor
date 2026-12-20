@@ -17,8 +17,7 @@
     4371,
     4374,
     4375,
-    4386,
-    4406
+    4386
   ],
   "detail": [
     {
@@ -164,14 +163,6 @@
       "volsNeeded": 1,
       "place": "Taronga Zoo Sydney",
       "note": "Social Movie Night : Movie TBC led by Leader Harrison TISL Lecture Theatre"
-    },
-    {
-      "slotNum": 4406,
-      "title": "Campaigns & Activations",
-      "start": "2027-01-13T10:00:00.000-05:00",
-      "volsNeeded": 1,
-      "place": "Taronga Zoo Sydney",
-      "note": "Litter Free Oceans Pop - Up; Meet at front of TISL ingrounds"
     }
   ],
   "lastDigest": "2026-12-20"
