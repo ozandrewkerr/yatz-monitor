@@ -1,6 +1,5 @@
 {
   "openSlots": [
-    4296,
     4298,
     4300,
     4301,
@@ -9,7 +8,6 @@
     4317,
     4326,
     4328,
-    4329,
     4331,
     4332,
     4334,
@@ -19,14 +17,6 @@
     4386
   ],
   "detail": [
-    {
-      "slotNum": 4296,
-      "title": "YATZeD",
-      "start": "2027-01-11T13:00:00.000-05:00",
-      "volsNeeded": 1,
-      "place": "Taronga Zoo Sydney",
-      "note": "Dinosaurs : Seminar Room 3"
-    },
     {
       "slotNum": 4298,
       "title": "YATZeD",
@@ -90,14 +80,6 @@
       "volsNeeded": 4,
       "place": "Taronga Zoo Sydney",
       "note": "Johnny Cakes #3 with Bill: Seminar Room 3"
-    },
-    {
-      "slotNum": 4329,
-      "title": "YATZeD",
-      "start": "2027-01-07T14:00:00.000-05:00",
-      "volsNeeded": 1,
-      "place": "Taronga Zoo Sydney",
-      "note": "Cultural Walk #1 with Bill: Seminar Room 3"
     },
     {
       "slotNum": 4331,
