@@ -14,8 +14,7 @@
     4334,
     4368,
     4371,
-    4374,
-    4386
+    4374
   ],
   "detail": [
     {
@@ -137,14 +136,6 @@
       "volsNeeded": 4,
       "place": "Taronga Zoo Sydney",
       "note": "Dinosaur Encounters: Meet GEO in The Concert Lawns near Backyard to Bush"
-    },
-    {
-      "slotNum": 4386,
-      "title": "Special Events",
-      "start": "2027-01-22T14:00:00.000-05:00",
-      "volsNeeded": 1,
-      "place": "Taronga Zoo Sydney",
-      "note": "Social Movie Night : Movie TBC led by Leader Harrison TISL Lecture Theatre"
     }
   ],
   "lastDigest": "2026-12-21"
