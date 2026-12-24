@@ -1,5 +1,6 @@
 {
   "openSlots": [
+    4294,
     4298,
     4300,
     4301,
@@ -7,6 +8,7 @@
     4315,
     4316,
     4317,
+    4326,
     4328,
     4331,
     4332,
@@ -18,6 +20,14 @@
     4406
   ],
   "detail": [
+    {
+      "slotNum": 4294,
+      "title": "YATZeD",
+      "start": "2027-01-06T10:00:00.000-05:00",
+      "volsNeeded": 1,
+      "place": "Taronga Zoo Sydney",
+      "note": "Community In and Around The Zoo: Seminar Room 3"
+    },
     {
       "slotNum": 4298,
       "title": "YATZeD",
@@ -73,6 +83,14 @@
       "volsNeeded": 14,
       "place": "Taronga Zoo Sydney",
       "note": "ID Badge Craft - Session 3, choose only one session"
+    },
+    {
+      "slotNum": 4326,
+      "title": "YATZeD",
+      "start": "2027-01-06T13:00:00.000-05:00",
+      "volsNeeded": 1,
+      "place": "Taronga Zoo Sydney",
+      "note": "Johnny Cakes #1 with Bill: Seminar Room 3"
     },
     {
       "slotNum": 4328,
