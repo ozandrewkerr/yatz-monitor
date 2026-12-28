@@ -13,6 +13,7 @@
     4332,
     4334,
     4363,
+    4365,
     4368,
     4371,
     4374,
@@ -123,6 +124,14 @@
       "volsNeeded": 1,
       "place": "Taronga Zoo Sydney",
       "note": "Afternoon Shift"
+    },
+    {
+      "slotNum": 4365,
+      "title": "Special Events",
+      "start": "2026-12-31T17:00:00.000-05:00",
+      "volsNeeded": 1,
+      "place": "Taronga Zoo Sydney",
+      "note": "New Year Eve: meet in Heritage Lunchroom 5.15pm"
     },
     {
       "slotNum": 4368,
