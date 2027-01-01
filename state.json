@@ -19,6 +19,7 @@
     4372,
     4373,
     4374,
+    4386,
     4406
   ],
   "detail": [
@@ -58,7 +59,7 @@
       "slotNum": 4315,
       "title": "YATZeD",
       "start": "2027-01-20T10:00:00.000-05:00",
-      "volsNeeded": 6,
+      "volsNeeded": 7,
       "place": "Taronga Zoo Sydney",
       "note": "ID Badge Craft - Session 1, choose only one session"
     },
@@ -138,7 +139,7 @@
       "slotNum": 4368,
       "title": "Special Events",
       "start": "2027-01-28T13:00:00.000-05:00",
-      "volsNeeded": 59,
+      "volsNeeded": 60,
       "place": "Taronga Zoo Sydney",
       "note": "Inverts Australia Movie Fundraiser: $15 tickets, more details to come"
     },
@@ -173,6 +174,14 @@
       "volsNeeded": 1,
       "place": "Taronga Zoo Sydney",
       "note": "Dinosaur Encounters: Meet GEO in The Concert Lawns near Backyard to Bush"
+    },
+    {
+      "slotNum": 4386,
+      "title": "Special Events",
+      "start": "2027-01-22T14:00:00.000-05:00",
+      "volsNeeded": 1,
+      "place": "Taronga Zoo Sydney",
+      "note": "Social Movie Night : Movie TBC led by Leader Harrison TISL Lecture Theatre"
     },
     {
       "slotNum": 4406,
