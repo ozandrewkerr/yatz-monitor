@@ -13,8 +13,11 @@
     4331,
     4332,
     4334,
+    4367,
     4368,
     4371,
+    4372,
+    4373,
     4374,
     4406
   ],
@@ -124,6 +127,14 @@
       "note": "Message Sticks #3 with Bill: Seminar Room 3"
     },
     {
+      "slotNum": 4367,
+      "title": "Campaigns & Activations",
+      "start": "2026-12-31T11:00:00.000-05:00",
+      "volsNeeded": 1,
+      "place": "Taronga Zoo Sydney",
+      "note": "Crawley Critters/Dinosaurs Alive Presentation: Meet Presenter in The Hive"
+    },
+    {
       "slotNum": 4368,
       "title": "Special Events",
       "start": "2027-01-28T13:00:00.000-05:00",
@@ -134,15 +145,31 @@
     {
       "slotNum": 4371,
       "title": "Campaigns & Activations",
-      "start": "2026-12-30T10:00:00.000-05:00",
-      "volsNeeded": 10,
+      "start": "2026-12-31T10:00:00.000-05:00",
+      "volsNeeded": 9,
       "place": "Taronga Zoo Sydney",
       "note": "Dinosaur Spot Guide - Morning Shift: meet GEO at Dino Hub"
     },
     {
+      "slotNum": 4372,
+      "title": "Campaigns & Activations",
+      "start": "2026-12-31T13:00:00.000-05:00",
+      "volsNeeded": 9,
+      "place": "Taronga Zoo Sydney",
+      "note": "Dinosaur Spot Guide - Afternoon Shift: meet GEO at Dino Hub"
+    },
+    {
+      "slotNum": 4373,
+      "title": "Campaigns & Activations",
+      "start": "2027-01-01T10:00:00.000-05:00",
+      "volsNeeded": 3,
+      "place": "Taronga Zoo Sydney",
+      "note": "Dinosaur Dig & Fossil Experience: meet GEO at Dino Hub"
+    },
+    {
       "slotNum": 4374,
       "title": "Campaigns & Activations",
-      "start": "2026-12-30T11:00:00.000-05:00",
+      "start": "2027-01-01T11:00:00.000-05:00",
       "volsNeeded": 1,
       "place": "Taronga Zoo Sydney",
       "note": "Dinosaur Encounters: Meet GEO in The Concert Lawns near Backyard to Bush"
